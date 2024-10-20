@@ -1,0 +1,13 @@
+# doom emacs
+dotfiles/.config/emacs
+
+# openlogi
+dotfiles/.config/openlogi/agent.lock
+dotfiles/.config/openlogi/agent.sock
+dotfiles/.config/openlogi/armed-session
+dotfiles/.config/openlogi/config.toml.lock
+dotfiles/.config/openlogi/config.toml.backup*
+dotfiles/.config/openlogi/input-monitoring-relaunch
+dotfiles/.config/openlogi/openlogi.lock
+dotfiles/.config/openlogi/overlay.claim
+dotfiles/.config/openlogi/overlay.lock
